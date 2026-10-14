@@ -1,0 +1,28 @@
+
+# FLEX - Datos confidenciales
+/data/
+*.xlsx
+*.xlsm
+*.xls
+*.csv
+*.parquet
+
+# Reportes y documentos locales
+/reports/
+*.pdf
+*.docx
+
+# Python
+__pycache__/
+*.pyc
+.venv/
+venv/
+.env
+.ipynb_checkpoints/
+
+# Jupyter
+.ipynb_checkpoints/
+
+# Sistema
+.DS_Store
+Thumbs.db
