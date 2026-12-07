@@ -109,7 +109,8 @@ Los datos no se distribuyen con el repositorio. Sin acceso autorizado a los arch
 
 - `docs/alcance_proyecto.md`: alcance original del proyecto.
 - `notebooks/`: metodología implementada, experimentos y evaluación.
-- Informe técnico y presentación final: consultar las versiones de entrega acordadas por el equipo.
+- [Informe técnico final (PDF)](Reporte_Final_FLEX_IEEE.pdf)
+- [Presentación final (PDF)](Mantenimiento%20predictivo%20en%20Flex%20Guadalajara.pdf)
 
 ## Confidencialidad
 
@@ -122,3 +123,10 @@ Los archivos originales, datos procesados y resultados sensibles de FLEX no debe
 Cada integrante trabaja en una rama propia. Los cambios se integran a `main` mediante Pull Requests después de una revisión por otro integrante.
 
 No modificar directamente los archivos de `data/raw/`. Antes de la entrega, revisar que el repositorio contenga únicamente código, documentación y evidencias autorizadas, y que las instrucciones coincidan con la versión final.
+
+
+## Reto académico complementario
+
+Como parte de las actividades académicas, el equipo desarrolló un reto independiente del proyecto FLEX, centrado en la segmentación de miotubos en imágenes de microscopía mediante aprendizaje profundo.
+
+- [Repositorio del reto de segmentación de miotubos](https://github.com/HectorKRVA01642284/RETO-MIOTUBOS_IMAGENES_2026)
